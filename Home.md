@@ -1,3 +1,2 @@
-# til
-ゲーム開発に関して日々学んだことや知ったこと(Today I Learned) を簡単にまとめて記録しておくリポジトリ
-特に見聞きした専門用語を中心にメモしています。
+- [ゲーム開発関連の専門用語・ビジネス用語](https://github.com/tsubasa-alife/til/wiki/GameDev)
+- [Unity](https://github.com/tsubasa-alife/til/wiki/Unity)
